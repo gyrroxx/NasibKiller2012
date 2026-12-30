@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>NasibKiller2012</title>
+<link rel="icon" href="icon.png">
+<meta name="description" content="Игра. Кнопка. Всё.">
+<meta property="og:title" content="NasibKiller2012">
+<meta property="og:image" content="https://gyrroxx.github.io/NasibKiller2012/icon.png">
+<style>
+*{margin:0;box-sizing:border-box}
+html,body{height:100%;overflow:hidden;background:#000}
+img{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+main{position:fixed;inset:auto 0 0;padding:0 4vw calc(3vh + env(safe-area-inset-bottom));text-align:center;font-family:Impact,"Arial Narrow",Haettenschweiler,sans-serif}
+a{display:inline-block;padding:.16em .42em .2em;background:#ff1f1f;color:#fff;font-size:clamp(34px,6vw,120px);line-height:1;text-transform:uppercase;text-decoration:none;box-shadow:0 .09em 0 #7d0000;transform:rotate(-2deg);transition:transform .08s,box-shadow .08s}
+a:active{transform:rotate(-2deg) translateY(.07em);box-shadow:0 .02em 0 #7d0000}
+a:focus-visible{outline:.06em solid #fff;outline-offset:.06em}
+p{margin-top:1.1em;color:#fff;font:600 15px/1.3 system-ui,sans-serif;text-shadow:0 0 3px #000,0 1px 6px #000}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){a:hover{animation:z .12s infinite}}
+@keyframes z{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(-1deg) scale(1.03)}}
+</style>
+</head>
+<body>
+<img src="bg.webp" alt="">
+<main>
+<a id="get" href="https://github.com/gyrroxx/NasibKiller2012/releases/latest/download/NasibKiller2012_Setup.exe">скачать игру ебать</a>
+<p>18+ &nbsp;·&nbsp; Windows 10/11 &nbsp;·&nbsp; 1,4 ГБ</p>
+</main>
+<script>
+const a = document.getElementById("get");
+a.addEventListener("click", () => { a.textContent = "качается, жди"; setTimeout(() => a.textContent = "скачать игру ебать", 6000); });
+</script>
+</body>
+</html>
